@@ -1,6 +1,34 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18161179015"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18161179015');
+  </script>
+
+  <!-- Event snippet for CLIQUE WPP conversion page -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.open(url, '_blank');
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-18161179015/XVtDCJuZzskcEIez9tND',
+          'value': 1.0,
+          'currency': 'BRL',
+          'event_callback': callback
+      });
+      return false;
+    }
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Salão de Beleza em Copacabana | Fast Escova Copacabana</title>
@@ -99,7 +127,8 @@
 
       <a class="btn btn--whatsapp btn--header"
          href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es."
-         target="_blank" rel="noopener" aria-label="Agendar horário pelo WhatsApp">
+         target="_blank" rel="noopener" aria-label="Agendar horário pelo WhatsApp"
+         onclick="return gtag_report_conversion(this.href);">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.07c-.24.68-1.4 1.32-1.93 1.37-.5.05-.99.24-3.35-.7-2.83-1.13-4.65-4.02-4.79-4.2-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.73 1.2 1.56 1.95 1.08.96 1.98 1.26 2.26 1.4.28.14.45.12.61-.07.16-.19.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
         WhatsApp
       </a>
@@ -115,7 +144,7 @@
       <a href="#contato">Contato</a>
       <a class="btn btn--whatsapp"
          href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es."
-         target="_blank" rel="noopener">Chamar no WhatsApp</a>
+         target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Chamar no WhatsApp</a>
     </nav>
   </header>
 
@@ -137,7 +166,8 @@
         </p>
         <a class="btn btn--whatsapp btn--lg"
            href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es."
-           target="_blank" rel="noopener" aria-label="Agendar horário agora pelo WhatsApp">
+           target="_blank" rel="noopener" aria-label="Agendar horário agora pelo WhatsApp"
+           onclick="return gtag_report_conversion(this.href);">
           <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.07c-.24.68-1.4 1.32-1.93 1.37-.5.05-.99.24-3.35-.7-2.83-1.13-4.65-4.02-4.79-4.2-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.73 1.2 1.56 1.95 1.08.96 1.98 1.26 2.26 1.4.28.14.45.12.61-.07.16-.19.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
           Agendar no WhatsApp
         </a>
@@ -178,7 +208,7 @@
             <div class="service-card__body">
               <h3>Escovas Fast</h3>
               <p>Escova, escova progressiva e modelagem com acabamento impecável e duradouro.</p>
-              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar no WhatsApp →</a>
+              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Agendar no WhatsApp →</a>
             </div>
           </article>
 
@@ -187,7 +217,7 @@
             <div class="service-card__body">
               <h3>Makes Fast</h3>
               <p>Maquiagem profissional para o dia a dia, eventos e ocasiões especiais.</p>
-              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar no WhatsApp →</a>
+              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Agendar no WhatsApp →</a>
             </div>
           </article>
 
@@ -196,7 +226,7 @@
             <div class="service-card__body">
               <h3>Unhas Fast</h3>
               <p>Manicure e pedicure com cuidado, precisão e as tendências do momento.</p>
-              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar no WhatsApp →</a>
+              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Agendar no WhatsApp →</a>
             </div>
           </article>
 
@@ -205,7 +235,7 @@
             <div class="service-card__body">
               <h3>Tratamentos Fast</h3>
               <p>Hidratação, reconstrução e tratamentos capilares para uma saúde renovada dos fios.</p>
-              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar no WhatsApp →</a>
+              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Agendar no WhatsApp →</a>
             </div>
           </article>
 
@@ -214,7 +244,7 @@
             <div class="service-card__body">
               <h3>Sobrancelhas Fast</h3>
               <p>Design de sobrancelhas que valoriza e harmoniza o seu olhar.</p>
-              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar no WhatsApp →</a>
+              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Agendar no WhatsApp →</a>
             </div>
           </article>
 
@@ -223,7 +253,7 @@
             <div class="service-card__body">
               <h3>Penteados Fast</h3>
               <p>Penteados e coques para festas, eventos e noivas, com elegância e sofisticação.</p>
-              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar no WhatsApp →</a>
+              <a class="service-card__cta" href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Agendar no WhatsApp →</a>
             </div>
           </article>
         </div>
@@ -338,7 +368,8 @@
           <div class="location__actions">
             <a class="btn btn--whatsapp"
                href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es."
-               target="_blank" rel="noopener" aria-label="Agendar horário pelo WhatsApp">
+               target="_blank" rel="noopener" aria-label="Agendar horário pelo WhatsApp"
+               onclick="return gtag_report_conversion(this.href);">
               Agendar no WhatsApp
             </a>
             <a class="btn btn--outline"
@@ -364,7 +395,8 @@
         <p>Agende agora seu horário na Fast Escova Copacabana e sinta a diferença de um atendimento premium, rápido e no coração de Copacabana.</p>
         <a class="btn btn--whatsapp btn--lg"
            href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es."
-           target="_blank" rel="noopener" aria-label="Agendar horário agora pelo WhatsApp">
+           target="_blank" rel="noopener" aria-label="Agendar horário agora pelo WhatsApp"
+           onclick="return gtag_report_conversion(this.href);">
           Agendar no WhatsApp Agora
         </a>
       </div>
@@ -397,7 +429,8 @@
   <!-- ===================== BOTÃO FLUTUANTE WHATSAPP ===================== -->
   <a class="whatsapp-float" id="whatsappFloat"
      href="https://wa.me/5521978505050?text=Ol%C3%A1%2C%20vi%20seus%20servi%C3%A7os%20e%20quero%20mais%20informa%C3%A7%C3%B5es."
-     target="_blank" rel="noopener" aria-label="Falar agora no WhatsApp">
+     target="_blank" rel="noopener" aria-label="Falar agora no WhatsApp"
+     onclick="return gtag_report_conversion(this.href);">
     <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.07c-.24.68-1.4 1.32-1.93 1.37-.5.05-.99.24-3.35-.7-2.83-1.13-4.65-4.02-4.79-4.2-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.73 1.2 1.56 1.95 1.08.96 1.98 1.26 2.26 1.4.28.14.45.12.61-.07.16-.19.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
   </a>
 
